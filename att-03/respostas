@@ -1,0 +1,9 @@
+1. Porque no content-box os 100% contam só o conteúdo. O padding e a borda aumentam a largura, e a margem ocupa mais espaço.
+
+2. A altura limita o tamanho da caixa. O overflow controla o excesso. Em .avisos, o auto cria rolagem quando precisa.
+
+3. Static, relative e sticky mantêm espaço. Absolute e fixed não. Float permite que o texto fique ao redor do elemento.
+
+4. Porque o filho está dentro de A. Se A está no nível 1 e B no 2, B fica por cima de todo o grupo A.
+
+5. O CSS pode mudar a posição visual, mas a ordem de leitura e do Tab continua seguindo o HTML. Isso pode confundir o usuário.
